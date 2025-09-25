@@ -1,0 +1,15 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #d0e4f0; /* 淡雅的藍灰色背景 */
+    font-family: sans-serif;
+}
+
+canvas {
+    border: 2px solid #000;
+    /* 背景色將由 script.js 中的漸層取代 */
+}
